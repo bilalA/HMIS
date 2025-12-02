@@ -1,0 +1,6 @@
+@SchedulingService_HostAddress = http://localhost:5042
+
+GET {{SchedulingService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

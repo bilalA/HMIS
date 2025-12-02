@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "nOWuXc0zfpa3SsfGbHM9kLohbx96j1tsYh3LFDoBO6Q=",
+  "Source": "SchedulingService",
+  "BasePath": "_content/SchedulingService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
