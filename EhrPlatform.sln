@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{64BDA969-76E5-4EB7-AAD0-87FF74D2F850}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{DF51222F-979A-4970-93AC-8A1D76B09854}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Core", "Core", "{43869024-8BC1-4E80-B5EA-BFC9A2652A83}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core.Contracts", "src\BuildingBlocks\Core\Core.Contracts\Core.Contracts.csproj", "{D616093E-F7FF-4C20-8078-AD47EF8C0CC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core.Infrastructure", "src\BuildingBlocks\Core\Core.Infrastructure\Core.Infrastructure.csproj", "{182127F4-1B91-4081-97EE-6F99184E54A7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{D93A9F7B-AC20-41D9-BEEF-9F50FEE72759}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IdentityService", "src\Services\IdentityService\IdentityService.csproj", "{8236BB2B-1AE2-4D01-9B2D-685759B3C573}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SchedulingService", "src\Services\SchedulingService\SchedulingService.csproj", "{8C3F62E4-2F71-4737-B7EA-2006C015B68B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D616093E-F7FF-4C20-8078-AD47EF8C0CC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D616093E-F7FF-4C20-8078-AD47EF8C0CC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D616093E-F7FF-4C20-8078-AD47EF8C0CC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D616093E-F7FF-4C20-8078-AD47EF8C0CC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{182127F4-1B91-4081-97EE-6F99184E54A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{182127F4-1B91-4081-97EE-6F99184E54A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{182127F4-1B91-4081-97EE-6F99184E54A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{182127F4-1B91-4081-97EE-6F99184E54A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8236BB2B-1AE2-4D01-9B2D-685759B3C573}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8236BB2B-1AE2-4D01-9B2D-685759B3C573}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8236BB2B-1AE2-4D01-9B2D-685759B3C573}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8236BB2B-1AE2-4D01-9B2D-685759B3C573}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8C3F62E4-2F71-4737-B7EA-2006C015B68B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C3F62E4-2F71-4737-B7EA-2006C015B68B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C3F62E4-2F71-4737-B7EA-2006C015B68B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C3F62E4-2F71-4737-B7EA-2006C015B68B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{DF51222F-979A-4970-93AC-8A1D76B09854} = {64BDA969-76E5-4EB7-AAD0-87FF74D2F850}
+		{43869024-8BC1-4E80-B5EA-BFC9A2652A83} = {DF51222F-979A-4970-93AC-8A1D76B09854}
+		{D616093E-F7FF-4C20-8078-AD47EF8C0CC2} = {43869024-8BC1-4E80-B5EA-BFC9A2652A83}
+		{182127F4-1B91-4081-97EE-6F99184E54A7} = {43869024-8BC1-4E80-B5EA-BFC9A2652A83}
+		{D93A9F7B-AC20-41D9-BEEF-9F50FEE72759} = {64BDA969-76E5-4EB7-AAD0-87FF74D2F850}
+		{8236BB2B-1AE2-4D01-9B2D-685759B3C573} = {D93A9F7B-AC20-41D9-BEEF-9F50FEE72759}
+		{8C3F62E4-2F71-4737-B7EA-2006C015B68B} = {D93A9F7B-AC20-41D9-BEEF-9F50FEE72759}
+	EndGlobalSection
+EndGlobal

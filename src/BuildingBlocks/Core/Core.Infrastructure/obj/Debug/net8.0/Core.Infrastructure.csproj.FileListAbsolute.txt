@@ -1,0 +1,13 @@
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.csproj.AssemblyReference.cache
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.AssemblyInfoInputs.cache
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.AssemblyInfo.cs
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.csproj.CoreCompileInputs.cache
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.sourcelink.json
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/bin/Debug/net8.0/Core.Infrastructure.deps.json
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/bin/Debug/net8.0/Core.Infrastructure.dll
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/bin/Debug/net8.0/Core.Infrastructure.pdb
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.dll
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/refint/Core.Infrastructure.dll
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/Core.Infrastructure.pdb
+/workspace/src/BuildingBlocks/Core/Core.Infrastructure/obj/Debug/net8.0/ref/Core.Infrastructure.dll

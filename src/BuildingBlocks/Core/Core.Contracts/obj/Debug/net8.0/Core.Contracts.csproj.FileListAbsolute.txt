@@ -1,0 +1,12 @@
+/workspace/src/BuildingBlocks/Core/Core.Contracts/bin/Debug/net8.0/Core.Contracts.deps.json
+/workspace/src/BuildingBlocks/Core/Core.Contracts/bin/Debug/net8.0/Core.Contracts.dll
+/workspace/src/BuildingBlocks/Core/Core.Contracts/bin/Debug/net8.0/Core.Contracts.pdb
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.AssemblyInfoInputs.cache
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.AssemblyInfo.cs
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.csproj.CoreCompileInputs.cache
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.sourcelink.json
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.dll
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/refint/Core.Contracts.dll
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/Core.Contracts.pdb
+/workspace/src/BuildingBlocks/Core/Core.Contracts/obj/Debug/net8.0/ref/Core.Contracts.dll

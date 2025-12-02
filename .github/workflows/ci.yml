@@ -1,0 +1,27 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Restore .NET dependencies
+        run: dotnet restore EhrPlatform.sln
+      - name: Build .NET services
+        run: dotnet build EhrPlatform.sln --configuration Release --no-restore
+      - name: Install web dependencies
+        run: npm install
+      - name: Lint scheduling portal
+        run: npm run lint --workspace scheduling-portal
+      - name: Type-check scheduling portal
+        run: npm run build --workspace scheduling-portal -- --no-lint
